@@ -1,0 +1,26 @@
+{
+  "name": "micro-frontends-book",
+  "version": "1.0.0",
+  "description": "micro-frontends-book",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duchao-duchao/micro-frontends-book.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/duchao-duchao/micro-frontends-book/issues"
+  },
+  "homepage": "https://github.com/duchao-duchao/micro-frontends-book#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
